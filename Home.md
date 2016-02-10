@@ -1,4 +1,4 @@
-# **Welcome to the wiki of the project for CS 389 Spring 2015!!!**
+# **Welcome to the wiki of the project for CS 389 Spring 2016**
 
 ## Topics
 
