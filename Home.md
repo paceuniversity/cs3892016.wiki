@@ -16,6 +16,7 @@
 * Git and GitHub
 * waffle.io
 * Android 
+* Slack
 
 ## Templates
 
