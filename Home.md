@@ -11,6 +11,8 @@
 
 ## Process
 
+* [Roles and process](http://csis.pace.edu/~scharff/public_html/gsd2016/gsd2014/teamscrumagile2016.docx)
+
 ## Tools
 
 * Git and GitHub
@@ -20,7 +22,6 @@
 
 ## Templates
 
-* [Roles and process](http://csis.pace.edu/~scharff/gsd2016/gsd2014/teamscrumagile2016.docx)
 * [Idea proposal ](http://csis.pace.edu/~scharff/gsd2016/ideaproposal2016.doc)
 * [Wiki content](http://mobilesenegal.org/gsd2014/WikiTemplate2016.docx)
 * [Sprint planning](http://mobilesenegal.org/gsd2014/SprintPlanning2016.docx)
