@@ -11,7 +11,7 @@
 
 ## Process
 
-* [Roles and process](http://csis.pace.edu/home/scharff/public_html/gsd2016/teamscrumagile2016.docx)
+* [Roles and process](http://csis.pace.edu/~scharff/public_html/gsd2016/teamscrumagile2016.docx)
 
 ## Tools
 
