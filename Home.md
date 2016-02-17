@@ -20,6 +20,15 @@
 
 ## Templates
 
+[Roles and process](http://csis.pace.edu/~scharff/gsd2016/gsd2014/teamscrumagile2016.docx)
+[Idea proposal ](http://csis.pace.edu/~scharff/gsd2016/ideaproposal2016.doc)
+[Wiki content](http://mobilesenegal.org/gsd2014/WikiTemplate2016.docx)
+[Sprint planning](http://mobilesenegal.org/gsd2014/SprintPlanning2016.docx)
+[Scrum template](http://mobilesenegal.org/gsd2014/ScrumTemplate2016.docx)
+[Demo & retrospective template](http://mobilesenegal.org/gsd2014/Demo%20and%20Retrospective%20Template2016.docx)
+[GitHub organization](http://mobilesenegal.org/gsd2014/GitHubOrganization2016.docx)
+[Presentation outline](http://mobilesenegal.org/gsd2014/PresentationOutline2016.docx)
+[Reflection on the software process] (http://mobilesenegal.org/gsd2014/SoftwareProcessReflection2016.docx)
 ## Projects of previous years
 
 * [2015](https://github.com/paceuniversity/cs3892015/wiki)
