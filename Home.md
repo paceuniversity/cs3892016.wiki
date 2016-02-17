@@ -23,13 +23,13 @@
 ## Templates
 
 * [Idea proposal ](http://csis.pace.edu/~scharff/gsd2016/ideaproposal2016.doc)
-* [Wiki content](http://mobilesenegal.org/gsd2014/WikiTemplate2016.docx)
-* [Sprint planning](http://mobilesenegal.org/gsd2014/SprintPlanning2016.docx)
-* [Scrum template](http://mobilesenegal.org/gsd2014/ScrumTemplate2016.docx)
-* [Demo & retrospective template](http://mobilesenegal.org/gsd2014/Demo%20and%20Retrospective%20Template2016.docx)
-* [GitHub organization](http://mobilesenegal.org/gsd2014/GitHubOrganization2016.docx)
-* [Presentation outline](http://mobilesenegal.org/gsd2014/PresentationOutline2016.docx)
-* [Reflection on the software process] (http://mobilesenegal.org/gsd2014/SoftwareProcessReflection2016.docx)
+* [Wiki content](http://csis.pace.edu/~scharff/gsd2016/WikiTemplate2016.docx)
+* [Sprint planning](http://csis.pace.edu/~scharff/gsd2016/SprintPlanning2016.docx)
+* [Scrum template](http://csis.pace.edu/~scharff/gsd2016/ScrumTemplate2016.docx)
+* [Demo & retrospective template](http://csis.pace.edu/~scharff/gsd2016/Demo%20and%20Retrospective%20Template2016.docx)
+* [GitHub organization](http://csis.pace.edu/~scharff/gsd2016/GitHubOrganization2016.docx)
+* [Presentation outline](http://csis.pace.edu/~scharff/gsd2016/PresentationOutline2016.docx)
+* [Reflection on the software process] (http://csis.pace.edu/~scharff/gsd2016/SoftwareProcessReflection2016.docx)
 
 ## Projects of previous years
 
