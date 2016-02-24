@@ -13,7 +13,7 @@ Slides: [http://bit.ly/1Q7s1NM](http://bit.ly/1Q7s1NM)
 
 ## Teams
 
-Team 1 `https://github.com/paceuniversity/CS3892016team1/wiki`
+Team 1 [Team 1](https://github.com/paceuniversity/CS3892016team1/wiki)
 
 Team 2 https://github.com/paceuniversity/CS3892016team2/wiki
 
