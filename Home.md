@@ -11,6 +11,18 @@ Slides: [http://bit.ly/1Q7s1NM](http://bit.ly/1Q7s1NM)
 ## Calendar
 [Calendar](https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k%40group.calendar.google.com&ctz=America/New_York)
 
+## Teams
+
+Team 1 `https://github.com/paceuniversity/CS3892016team1/wiki`
+
+Team 2 https://github.com/paceuniversity/CS3892016team2/wiki
+
+Team 3 https://github.com/paceuniversity/CS3892016team3/wiki
+
+Team 4 https://github.com/paceuniversity/CS3892016team4/wiki
+
+Team 5 https://github.com/paceuniversity/CS3892016team5/wiki
+
 ## Process
 
 * [Roles and process](http://csis.pace.edu/~scharff/gsd2016/teamscrumagile2016.docx)
