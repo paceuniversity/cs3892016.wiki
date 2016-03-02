@@ -1,6 +1,6 @@
 ## **Wiki of the project for CS 389 Spring 2016**
 
-![logo](http://csis.pace.edu/~scharff/public_html/gsd2016/smallcs389logo.png)
+![logo](http://csis.pace.edu/~scharff/gsd2016/smallcs389logo.png)
 
 ## Topics
 
