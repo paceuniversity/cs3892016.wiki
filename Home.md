@@ -1,5 +1,7 @@
 ## **Wiki of the project for CS 389 Spring 2016**
 
+![logo](http://csis.pace.edu/home/scharff/public_html/gsd2016/smallcs389logo.png)
+
 ## Topics
 
 * Mobile apps for Brazil!
