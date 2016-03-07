@@ -13,6 +13,10 @@ Slides: [http://bit.ly/1Q7s1NM](http://bit.ly/1Q7s1NM)
 ## Calendar
 [Calendar](https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k%40group.calendar.google.com&ctz=America/New_York)
 
+## Slack team
+
+[cs3892016](https://cs3892016.slack.com/messages)
+
 ## Teams
 
 [Team 1](https://github.com/paceuniversity/CS3892016team1/wiki)
