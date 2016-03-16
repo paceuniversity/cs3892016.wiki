@@ -19,15 +19,15 @@ Slides: [http://bit.ly/1Q7s1NM](http://bit.ly/1Q7s1NM)
 
 ## Teams
 
-[Team 1](https://github.com/paceuniversity/CS3892016team1/wiki)
+[Team 1 - Um Inimigo com Asas](https://github.com/paceuniversity/CS3892016team1/wiki)
 
-[Team 2](https://github.com/paceuniversity/CS3892016team2/wiki)
+[Team 2 - Meu Pipa](https://github.com/paceuniversity/CS3892016team2/wiki)
 
-[Team 3](https://github.com/paceuniversity/CS3892016team3/wiki)
+[Team 3 - Tamo junto](https://github.com/paceuniversity/CS3892016team3/wiki)
 
-[Team 4](https://github.com/paceuniversity/CS3892016team4/wiki)
+[Team 4 - ZikAlert](https://github.com/paceuniversity/CS3892016team4/wiki)
 
-[Team 5](https://github.com/paceuniversity/CS3892016team5/wiki)
+[Team 5 - Mutirão](https://github.com/paceuniversity/CS3892016team5/wiki)
 
 ## Process
 
