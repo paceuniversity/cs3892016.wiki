@@ -65,3 +65,5 @@ Slides: [http://bit.ly/1Q7s1NM](http://bit.ly/1Q7s1NM)
   * [XP Game](http://www.agilebelgium.be/xpgame/)
   * [Scrum Primer](http://www.scrumprimer.org/)
   * [Pair Programming](https://collaboration.csc.ncsu.edu/laurie/Papers/Kindergarten.PDF)
+
+![logohhh](https://drive.google.com/open?id=0B30L5EBqKT_mbkxXOEdDdWJmbDg)
